@@ -1,0 +1,1001 @@
+# Copyright (C) 2025 VWThemes
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Veterinary Hospital 1.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/veterinary-hospital\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-10-13T13:24:18+05:30\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: veterinary-hospital\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Veterinary Hospital"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://www.vwthemes.com/products/vw-veterinary-hospital"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Looking for a professional, user-friendly solution to build a veterinary hospital website? Our Veterinary Hospital Theme is designed specifically for veterinary clinics, pet care centers, and animal hospitals, offering an all-in-one solution that combines functionality, style, and ease of use. With a responsive layout, your website will look perfect on desktops, tablets, and mobile devices, ensuring pet owners can easily access your services anytime. Whether you offer pet surgery, vaccinations, or wellness checkups, this theme highlights your veterinary hospital’s expertise and commitment to animal care. The theme is fully compatible with popular plugins and includes customizable sections for appointment booking, veterinary staff profiles, service listings, and patient testimonials. Showcase your veterinary hospital’s modern facilities, specialized treatments, and emergency care options to attract more clients. Integrated SEO optimization ensures your veterinary hospital ranks higher in search engines, helping local pet owners find your services quickly. With built-in support for blogs and news updates, you can share essential pet care tips, veterinary advice, and hospital announcements. Key features include responsive design, WooCommerce support for pet products, drag-and-drop page builder, customizable color schemes, and fast-loading pages. Whether your veterinary hospital focuses on small animals, exotic pets, or large animals, this theme provides a polished and professional online presence. Perfect for veterinary clinics, animal hospitals, pet health centers, and emergency veterinary services, this Veterinary Hospital Theme combines modern design with essential functionality to help your practice grow."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "VWThemes"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.vwthemes.com/"
+msgstr ""
+
+#: inc/block-patterns.php:33
+msgid "Default header"
+msgstr ""
+
+#: inc/block-patterns.php:38
+msgid "Default footer"
+msgstr ""
+
+#: inc/block-patterns.php:43
+msgid "Home Banner"
+msgstr ""
+
+#: inc/block-patterns.php:47
+#: inc/block-patterns.php:132
+msgid "Our Speciality Section"
+msgstr ""
+
+#: inc/block-patterns.php:51
+#: inc/block-patterns.php:133
+msgid "About Us Section"
+msgstr ""
+
+#: inc/block-patterns.php:55
+#: inc/block-patterns.php:134
+msgid "Testimonial Section"
+msgstr ""
+
+#: inc/block-patterns.php:59
+#: inc/block-patterns.php:135
+msgid "News Section"
+msgstr ""
+
+#: inc/block-patterns.php:63
+#: inc/block-patterns.php:136
+msgid "FAQ Section"
+msgstr ""
+
+#: inc/block-patterns.php:67
+msgid "Primary Sidebar"
+msgstr ""
+
+#: inc/block-patterns.php:71
+msgid "404 content"
+msgstr ""
+
+#: inc/block-patterns.php:75
+msgid "Post Single Column"
+msgstr ""
+
+#: inc/block-patterns.php:80
+msgid "Post Two Column"
+msgstr ""
+
+#: inc/block-patterns.php:85
+msgid "Post Three Column"
+msgstr ""
+
+#: inc/block-patterns.php:90
+msgid "Post Four Column"
+msgstr ""
+
+#: inc/block-patterns.php:95
+msgid "Feature Post Column"
+msgstr ""
+
+#: inc/block-patterns.php:100
+msgid "Comment Section 1"
+msgstr ""
+
+#: inc/block-patterns.php:104
+msgid "Cover With Post Title"
+msgstr ""
+
+#: inc/block-patterns.php:108
+msgid "Cover With Search Title"
+msgstr ""
+
+#: inc/block-patterns.php:112
+msgid "Cover With Archive Title"
+msgstr ""
+
+#: inc/block-patterns.php:116
+msgid "Cover With Index Title"
+msgstr ""
+
+#: inc/block-patterns.php:120
+msgid "Theme Button"
+msgstr ""
+
+#: inc/block-patterns.php:126
+msgid "Footers"
+msgstr ""
+
+#: inc/block-patterns.php:127
+msgid "Headers"
+msgstr ""
+
+#: inc/block-patterns.php:128
+#: patterns/footer-default.php:44
+#: patterns/primary-sidebar.php:27
+msgid "Pages"
+msgstr ""
+
+#: inc/block-patterns.php:129
+msgid "Query"
+msgstr ""
+
+#: inc/block-patterns.php:130
+msgid "Sidebars"
+msgstr ""
+
+#: inc/block-patterns.php:131
+msgid "Banner Sections"
+msgstr ""
+
+#: inc/block-patterns.php:137
+msgid "Comment Sections"
+msgstr ""
+
+#: inc/block-patterns.php:138
+msgid "Theme Button Sections"
+msgstr ""
+
+#: patterns/about-us-section.php
+msgctxt "Pattern title"
+msgid "About Us Section"
+msgstr ""
+
+#: patterns/about-us-section.php:24
+msgid "about pawmedix"
+msgstr ""
+
+#: patterns/about-us-section.php:28
+msgid "Compassionate Pet Care, Tailored Just for Them"
+msgstr ""
+
+#: patterns/about-us-section.php:32
+#: patterns/about-us-section.php:46
+#: patterns/about-us-section.php:60
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin nisi elit, consequat pharetra elementum nec, eleifend non turpis."
+msgstr ""
+
+#: patterns/about-us-section.php:42
+msgid "guaranteed satisfaction"
+msgstr ""
+
+#: patterns/about-us-section.php:56
+msgid "best treatment offered"
+msgstr ""
+
+#: patterns/comment-section-1.php
+msgctxt "Pattern title"
+msgid "Comment Section 1"
+msgstr ""
+
+#: patterns/cover-with-archive-title.php
+msgctxt "Pattern title"
+msgid "Cover With Archive Title"
+msgstr ""
+
+#: patterns/cover-with-index-title.php
+msgctxt "Pattern title"
+msgid "Cover With Index Title"
+msgstr ""
+
+#: patterns/cover-with-index-title.php:11
+msgid "BLOG"
+msgstr ""
+
+#: patterns/cover-with-post-title.php
+msgctxt "Pattern title"
+msgid "Cover With Post Title"
+msgstr ""
+
+#: patterns/cover-with-search-title.php
+msgctxt "Pattern title"
+msgid "Cover With Search Title"
+msgstr ""
+
+#: patterns/faq-section.php
+msgctxt "Pattern title"
+msgid "FAQ's Section"
+msgstr ""
+
+#: patterns/faq-section.php:16
+msgid "faq"
+msgstr ""
+
+#: patterns/faq-section.php:20
+msgid "have any questions for us?"
+msgstr ""
+
+#: patterns/faq-section.php:32
+msgid "What services do you offer for pets?"
+msgstr ""
+
+#: patterns/faq-section.php:33
+#: patterns/faq-section.php:39
+#: patterns/faq-section.php:45
+#: patterns/faq-section.php:51
+#: patterns/faq-section.php:59
+#: patterns/faq-section.php:65
+#: patterns/faq-section.php:71
+#: patterns/faq-section.php:77
+msgid "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since."
+msgstr ""
+
+#: patterns/faq-section.php:38
+msgid "Do you provide emergency veterinary care?"
+msgstr ""
+
+#: patterns/faq-section.php:44
+msgid "How can I book an appointment online?"
+msgstr ""
+
+#: patterns/faq-section.php:50
+msgid "Are grooming services available for all breeds?"
+msgstr ""
+
+#: patterns/faq-section.php:58
+msgid "Do you offer pet boarding and daycare?"
+msgstr ""
+
+#: patterns/faq-section.php:64
+msgid "What vaccinations are required for boarding?"
+msgstr ""
+
+#: patterns/faq-section.php:70
+msgid "Can I get a home visit for my pet?"
+msgstr ""
+
+#: patterns/faq-section.php:76
+msgid "How do you ensure pets’ safety and hygiene?"
+msgstr ""
+
+#: patterns/feature-post-column.php
+msgctxt "Pattern title"
+msgid "Feature Post Column"
+msgstr ""
+
+#: patterns/feature-post-column.php:46
+msgid "Popular News"
+msgstr ""
+
+#: patterns/feature-post-column.php:101
+msgid ""
+"Life Is Either A Daring Adventure Or Nothing At\n"
+"\t\t\t\t\t\t\tAll"
+msgstr ""
+
+#: patterns/feature-post-column.php:151
+msgid "Recent News"
+msgstr ""
+
+#: patterns/footer-default.php
+msgctxt "Pattern title"
+msgid "Footer Default"
+msgstr ""
+
+#: patterns/footer-default.php:15
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi nec lectus vel velit aliquet dictum. Sed sed ante ut ligula lobortis pellentesque. Etiam luctus interdum molestie. Aliquam in viverra augue. Sed sem nisi, finibus eu diam quis, malesuada imperdiet felis. Aliquam erat volutpat. Suspendisse potenti."
+msgstr ""
+
+#: patterns/footer-default.php:31
+msgid "useful links"
+msgstr ""
+
+#: patterns/footer-default.php:36
+msgid "Home"
+msgstr ""
+
+#: patterns/footer-default.php:40
+msgid "About Us"
+msgstr ""
+
+#: patterns/footer-default.php:48
+msgid "Blogs"
+msgstr ""
+
+#: patterns/footer-default.php:52
+msgid "Contact Us"
+msgstr ""
+
+#: patterns/footer-default.php:59
+#: patterns/our-speciality-section.php:11
+msgid "our speciality"
+msgstr ""
+
+#: patterns/footer-default.php:64
+msgid "Movies"
+msgstr ""
+
+#: patterns/footer-default.php:68
+msgid "Travels"
+msgstr ""
+
+#: patterns/footer-default.php:72
+msgid "Foods"
+msgstr ""
+
+#: patterns/footer-default.php:79
+msgid "address info"
+msgstr ""
+
+#: patterns/footer-default.php:84
+#: patterns/header-default.php:62
+msgid "+911234567890"
+msgstr ""
+
+#: patterns/footer-default.php:88
+msgid "supoort@example.com"
+msgstr ""
+
+#: patterns/footer-default.php:92
+#: patterns/header-default.php:98
+msgid "55,dummy street, lane, US"
+msgstr ""
+
+#: patterns/footer-default.php:101
+msgid "Veterinary Hospital Theme By VWThemes"
+msgstr ""
+
+#: patterns/header-default.php
+msgctxt "Pattern title"
+msgid "Header Default"
+msgstr ""
+
+#: patterns/header-default.php:46
+msgid "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book."
+msgstr ""
+
+#: patterns/header-default.php:58
+msgid "call us"
+msgstr ""
+
+#: patterns/header-default.php:76
+msgid "email"
+msgstr ""
+
+#: patterns/header-default.php:80
+msgid "support@example.com"
+msgstr ""
+
+#: patterns/header-default.php:94
+msgid "location"
+msgstr ""
+
+#: patterns/hidden-404.php
+msgctxt "Pattern title"
+msgid "Hidden 404"
+msgstr ""
+
+#: patterns/hidden-404.php:13
+msgid "Page Not Found"
+msgstr ""
+
+#: patterns/hidden-404.php:17
+msgid "This page could not be found. Maybe try a search?"
+msgstr ""
+
+#: patterns/home-banner.php
+msgctxt "Pattern title"
+msgid "Home Banner"
+msgstr ""
+
+#: patterns/home-banner.php:11
+msgid "compassionate care for every paw & claw"
+msgstr ""
+
+#: patterns/home-banner.php:15
+msgid "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the"
+msgstr ""
+
+#: patterns/home-banner.php:20
+msgid "appointment"
+msgstr ""
+
+#: patterns/news-section.php
+msgctxt "Pattern title"
+msgid "News Section"
+msgstr ""
+
+#: patterns/news-section.php:16
+msgid "our latest news"
+msgstr ""
+
+#: patterns/news-section.php:20
+msgid "blog insights"
+msgstr ""
+
+#: patterns/our-speciality-section.php
+msgctxt "Pattern title"
+msgid "Our Speciality Section"
+msgstr ""
+
+#: patterns/our-speciality-section.php:15
+msgid "we specialize in"
+msgstr ""
+
+#: patterns/our-speciality-section.php:20
+msgid "view all speciality"
+msgstr ""
+
+#: patterns/our-speciality-section.php:30
+msgid "expert care"
+msgstr ""
+
+#: patterns/our-speciality-section.php:34
+#: patterns/our-speciality-section.php:52
+#: patterns/our-speciality-section.php:70
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do e"
+msgstr ""
+
+#: patterns/our-speciality-section.php:48
+msgid "advanced treatment"
+msgstr ""
+
+#: patterns/our-speciality-section.php:66
+msgid "compassionate staff"
+msgstr ""
+
+#: patterns/post-content-1.php
+msgctxt "Pattern title"
+msgid "Post Content 1"
+msgstr ""
+
+#: patterns/post-listing-four-column.php
+msgctxt "Pattern title"
+msgid "Post Listing Four Column"
+msgstr ""
+
+#: patterns/post-listing-single-column.php
+msgctxt "Pattern title"
+msgid "Post Listing Single Column"
+msgstr ""
+
+#: patterns/post-listing-three-column.php
+msgctxt "Pattern title"
+msgid "Post Listing Three Column"
+msgstr ""
+
+#: patterns/post-listing-two-column.php
+msgctxt "Pattern title"
+msgid "Post Listing Two Column"
+msgstr ""
+
+#: patterns/primary-sidebar.php
+msgctxt "Pattern title"
+msgid "Primary Sidebar"
+msgstr ""
+
+#: patterns/primary-sidebar.php:11
+msgid "Search"
+msgstr ""
+
+#: patterns/primary-sidebar.php:19
+msgid "Archive"
+msgstr ""
+
+#: patterns/primary-sidebar.php:35
+msgid "Tags"
+msgstr ""
+
+#: patterns/primary-sidebar.php:43
+msgid "Recent Posts"
+msgstr ""
+
+#: patterns/primary-sidebar.php:51
+msgid "Social Media"
+msgstr ""
+
+#: patterns/product-sidebar.php
+msgctxt "Pattern title"
+msgid "Product Sidebar"
+msgstr ""
+
+#: patterns/product-sidebar.php:11
+msgid "Filter by price"
+msgstr ""
+
+#: patterns/product-sidebar.php:21
+msgid "Categories"
+msgstr ""
+
+#: patterns/product-sidebar.php:29
+msgid "Active filters"
+msgstr ""
+
+#: patterns/product-sidebar.php:39
+msgid "Filter by stock status"
+msgstr ""
+
+#: patterns/product-sidebar.php:49
+msgid "Filter by attribute"
+msgstr ""
+
+#: patterns/product-sidebar.php:59
+msgid "Filter by rating"
+msgstr ""
+
+#: patterns/shop-title-cover.php
+msgctxt "Pattern title"
+msgid "Shop Title Cover"
+msgstr ""
+
+#: patterns/shop-title-cover.php:11
+msgid "Shop"
+msgstr ""
+
+#: patterns/testimonial-section.php
+msgctxt "Pattern title"
+msgid "Testimonial Section"
+msgstr ""
+
+#: patterns/testimonial-section.php:16
+msgid "testimonials"
+msgstr ""
+
+#: patterns/testimonial-section.php:20
+msgid "clients insights"
+msgstr ""
+
+#: patterns/testimonial-section.php:33
+#: patterns/testimonial-section.php:53
+#: patterns/testimonial-section.php:73
+#: patterns/testimonial-section.php:93
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam lobortis laoreet ante, ut rutrum felis tincidunt vel. Proin tellus magna, malesuada sit amet justo non, interdum congue tortor. Donec volutpat sollicitudin urna consequat luctus."
+msgstr ""
+
+#: patterns/testimonial-section.php:37
+msgid "ruth polina"
+msgstr ""
+
+#: patterns/testimonial-section.php:41
+msgid "sales associate"
+msgstr ""
+
+#: patterns/testimonial-section.php:57
+msgid "john wick"
+msgstr ""
+
+#: patterns/testimonial-section.php:61
+msgid "retail specialist"
+msgstr ""
+
+#: patterns/testimonial-section.php:77
+msgid "sophia james"
+msgstr ""
+
+#: patterns/testimonial-section.php:81
+msgid "studio executive"
+msgstr ""
+
+#: patterns/testimonial-section.php:97
+msgid "Liam Alexander"
+msgstr ""
+
+#: patterns/testimonial-section.php:101
+msgid "Business Analyst"
+msgstr ""
+
+#: patterns/theme-button.php
+msgctxt "Pattern title"
+msgid "Theme Button"
+msgstr ""
+
+#: patterns/theme-button.php:10
+msgid "READ MORE"
+msgstr ""
+
+#: styles/blue-green.json
+msgctxt "Style variation name"
+msgid "Blue Green"
+msgstr ""
+
+#: styles/blue-green.json
+#: styles/deep-blue.json
+#: styles/forest-green.json
+#: styles/midnight-indigo.json
+#: styles/olive-brown.json
+#: styles/reddish-brown.json
+#: styles/teal-green.json
+#: theme.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: styles/blue-green.json
+#: styles/deep-blue.json
+#: styles/forest-green.json
+#: styles/midnight-indigo.json
+#: styles/olive-brown.json
+#: styles/reddish-brown.json
+#: styles/teal-green.json
+#: theme.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: styles/blue-green.json
+#: styles/deep-blue.json
+#: styles/forest-green.json
+#: styles/midnight-indigo.json
+#: styles/olive-brown.json
+#: styles/reddish-brown.json
+#: styles/teal-green.json
+#: theme.json
+msgctxt "Color name"
+msgid "Section Bg Color"
+msgstr ""
+
+#: styles/blue-green.json
+#: styles/deep-blue.json
+#: styles/forest-green.json
+#: styles/midnight-indigo.json
+#: styles/olive-brown.json
+#: styles/reddish-brown.json
+#: styles/teal-green.json
+#: theme.json
+msgctxt "Color name"
+msgid "Section Text Color"
+msgstr ""
+
+#: styles/blue-green.json
+#: styles/deep-blue.json
+#: styles/forest-green.json
+#: styles/midnight-indigo.json
+#: styles/olive-brown.json
+#: styles/reddish-brown.json
+#: styles/teal-green.json
+#: theme.json
+msgctxt "Color name"
+msgid "Sec Border Color"
+msgstr ""
+
+#: styles/blue-green.json
+#: styles/deep-blue.json
+#: styles/forest-green.json
+#: styles/midnight-indigo.json
+#: styles/olive-brown.json
+#: styles/reddish-brown.json
+#: styles/teal-green.json
+#: theme.json
+msgctxt "Color name"
+msgid "Heading Color"
+msgstr ""
+
+#: styles/blue-green.json
+#: styles/deep-blue.json
+#: styles/forest-green.json
+#: styles/midnight-indigo.json
+#: styles/olive-brown.json
+#: styles/reddish-brown.json
+#: styles/teal-green.json
+#: theme.json
+msgctxt "Color name"
+msgid "Foreground"
+msgstr ""
+
+#: styles/blue-green.json
+#: styles/deep-blue.json
+#: styles/forest-green.json
+#: styles/midnight-indigo.json
+#: styles/olive-brown.json
+#: styles/reddish-brown.json
+#: styles/teal-green.json
+#: theme.json
+msgctxt "Color name"
+msgid "Background"
+msgstr ""
+
+#: styles/deep-blue.json
+msgctxt "Style variation name"
+msgid "Deep Blue"
+msgstr ""
+
+#: styles/forest-green.json
+msgctxt "Style variation name"
+msgid "Forest Green"
+msgstr ""
+
+#: styles/midnight-indigo.json
+msgctxt "Style variation name"
+msgid "Midnight Indigo"
+msgstr ""
+
+#: styles/olive-brown.json
+msgctxt "Style variation name"
+msgid "Olive Brown"
+msgstr ""
+
+#: styles/reddish-brown.json
+msgctxt "Style variation name"
+msgid "Reddish Brown"
+msgstr ""
+
+#: styles/teal-green.json
+msgctxt "Style variation name"
+msgid "Teal Green"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blank"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page (No Title / Feature Image)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blog Page (Sidebar on Left)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blog Page (Sidebar on Right)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single Page (Sidebar on Right)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single Page (Sidebar on Left)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single Post (Sidebar on Right)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Single Post (Sidebar on Left)"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Foreground and background"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Foreground and secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Foreground and tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Primary and background"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Primary and secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Duotone name"
+msgid "Primary and tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical secondary to tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical secondary to background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Vertical background to secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Secondary background to Secondary dark background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Secondary background dark to Secondary  background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal primary to foreground"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal secondary to background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal secondary to background left"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal secondary to background right"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal background to secondary"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal tertiary to background"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal background to tertiary"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "1"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "3"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "4"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "5"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "6"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "7"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Sacramento"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Bad Script"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Sen"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Outfit"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Syne"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Raleway"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Tiny"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Upper Heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Normal"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Content Heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra large (Recent Post Title)"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge (Display)"
+msgstr ""
